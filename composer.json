@@ -1,0 +1,6 @@
+{
+    "require": {
+        "twilio/sdk": "^8.7",
+        "dompdf/dompdf": "^3.1"
+    }
+}
